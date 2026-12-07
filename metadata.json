@@ -1,0 +1,6 @@
+{
+  "name": "ToneDeck",
+  "description": "Audio profile manager with custom ring, vibration, notification, and media sliders plus instant Quick Tile profile switching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
