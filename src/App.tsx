@@ -11,9 +11,11 @@ import {
   Volume2,
   VolumeX,
 } from 'lucide-react';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { ProfileIcon } from './components/ProfileIcon';
 import { ProfileListItem } from './components/ProfileListItem';
 import { ProfileModal } from './components/ProfileModal';
+import { PWAInstallBanner } from './components/PWAInstallBanner';
 import { QuickTilePanel } from './components/QuickTilePanel';
 import { SystemSettingsPanel } from './components/SystemSettingsPanel';
 import {
@@ -676,6 +678,8 @@ export default function App() {
                 onSelectProfile={handleSelectProfile}
                 onChangeTileSize={handleChangeTileSize}
               />
+
+              <PWAInstallBanner />
             </aside>
           </div>
         </main>
@@ -690,6 +694,9 @@ export default function App() {
         onSave={handleSaveProfile}
         onDelete={handleDeleteProfile}
       />
+
+      {/* Offline Connectivity Notice */}
+      <OfflineIndicator />
 
       {/* Brief Confirmation Toast */}
       {toastMessage && (
